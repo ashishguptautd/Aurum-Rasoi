@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aurum Rasoi opens in its dark Noir theme; the Ivory theme recolours the bars from the page -->
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/splash</item>
+        <item name="android:statusBarColor">#0f0a08</item>
+        <item name="android:navigationBarColor">#0f0a08</item>
+    </style>
+    <color name="splash">#0f0a08</color>
+</resources>
